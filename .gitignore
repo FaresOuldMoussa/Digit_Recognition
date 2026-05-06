@@ -1,1 +1,15 @@
-/bin/
+# Eclipse build files
+bin/
+target/
+
+# Eclipse project settings
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
